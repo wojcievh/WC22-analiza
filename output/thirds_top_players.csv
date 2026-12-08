@@ -1,0 +1,19 @@
+player_id,player_name,team_name,third,attempts,completed,success_rate,ci_low,ci_high
+3009,Kylian Mbappé Lottin,France,Defensywna (0–40),0,0,0.0,0.0,0.0
+3009,Kylian Mbappé Lottin,France,Środkowa (40–80),16,11,0.6875,0.44404355834740666,0.8583535614521796
+3009,Kylian Mbappé Lottin,France,Atakująca (80–120),34,19,0.5588235294117647,0.3945389925620307,0.7111651775375785
+5503,Lionel Andrés Messi Cuccittini,Argentina,Defensywna (0–40),3,3,1.0,0.4385029682449546,1.0
+5503,Lionel Andrés Messi Cuccittini,Argentina,Środkowa (40–80),15,11,0.7333333333333333,0.4804956594401943,0.8910254667430761
+5503,Lionel Andrés Messi Cuccittini,Argentina,Atakująca (80–120),18,12,0.6666666666666666,0.43749467295945105,0.837212252491663
+39565,Jamal Musiala,Germany,Defensywna (0–40),0,0,0.0,0.0,0.0
+39565,Jamal Musiala,Germany,Środkowa (40–80),11,7,0.6363636363636364,0.35380117450784887,0.8483352890463243
+39565,Jamal Musiala,Germany,Atakująca (80–120),22,15,0.6818181818181818,0.47318597741042745,0.8363940681864375
+2995,Ángel Fabián Di María Hernández,Argentina,Defensywna (0–40),2,1,0.5,0.09453120573423074,0.9054687942657693
+2995,Ángel Fabián Di María Hernández,Argentina,Środkowa (40–80),7,4,0.5714285714285714,0.2504583645276572,0.8417801447485302
+2995,Ángel Fabián Di María Hernández,Argentina,Atakująca (80–120),20,13,0.65,0.43285427668523624,0.818808175898918
+3625,Sofiane Boufal,Morocco,Defensywna (0–40),2,2,1.0,0.34238022750665303,1.0
+3625,Sofiane Boufal,Morocco,Środkowa (40–80),10,5,0.5,0.236593090512564,0.7634069094874361
+3625,Sofiane Boufal,Morocco,Atakująca (80–120),8,5,0.625,0.30574239460262737,0.8631557141764026
+12365,Alphonso Davies,Canada,Defensywna (0–40),0,0,0.0,0.0,0.0
+12365,Alphonso Davies,Canada,Środkowa (40–80),13,8,0.6153846153846154,0.355228915126657,0.8229029220223743
+12365,Alphonso Davies,Canada,Atakująca (80–120),9,4,0.4444444444444444,0.18877852109766452,0.733348706504507
